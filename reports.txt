@@ -1,4 +1,4 @@
-===== Run at Fri Dec  4 20:49:06 UTC 2026 =====
-🔍 Total unique proxies to test: 13398
-🎉 Done! 1148 working proxies saved to 'working_proxies.txt'
+===== Run at Sat Dec  5 03:23:06 UTC 2026 =====
+🔍 Total unique proxies to test: 13038
+🎉 Done! 1334 working proxies saved to 'working_proxies.txt'
 
